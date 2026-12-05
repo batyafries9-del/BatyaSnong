@@ -1,9 +1,9 @@
 # BatyaSnong
 
-Momentaufnahme des **unbearbeiteten** CapCut-Projekts (Kopie „Vocal Enhancement – Professional Mix“ von Projekt 1203).
-Es wurde noch keine Audiobearbeitung durchgeführt.
+- `capcut-projekt-bearbeitet/`: CapCut-Projekt "Vocal Enhancement - Professional Mix" mit bearbeiteten WAV-Dateien (`Resources/vocal_mix/processed/`).
+- `capcut-projekt/`: unbearbeiteter Stand.
+- `medien/`: Originalaufnahmen und Instrumental.
+- `STRATEGIE.md`: Befunde und Vorgehen.
 
-- `capcut-projekt/` – Projektdateien (ohne Schlüssel- und Sperrdateien; Geräte-Kennungen geleert)
-- `medien/` – die im Projekt verwendeten Aufnahmen und das Instrumental
-
-Hinweis: Die Medienpfade im Projekt zeigen weiterhin auf den Downloads-Ordner des Computers, nicht auf `medien/`.
+Gerätekennungen und Schlüsseldateien sind nicht enthalten. Die Pfade in den Projektdateien beziehen sich auf den ursprünglichen Computer.
+Der neue Mix wurde gemessen, aber noch nicht nach Gehör oder in CapCut geprüft.
